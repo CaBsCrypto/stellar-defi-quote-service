@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "0.1-draft",
+  "name": "Stellar DeFi Quote Service",
+  "slug": "stellar-defi-quote-service",
+  "version": "0.1.0",
+  "description": "Cotización educativa y explicación de riesgo para swaps Stellar basada en fixtures deterministas.",
+  "capabilities": [{ "name": "get_swap_risk_quote", "transport": "http", "method": "POST", "path": "/api/quote" }],
+  "payment": { "enabled": false, "status": "FUTURE_X402_TESTNET_ONLY", "httpStatusToday": 200, "note": "El demo local es gratuito. HTTP 402 y metadatos x402 no están implementados." },
+  "networkAccess": false,
+  "dataMode": "DETERMINISTIC_FIXTURE",
+  "safety": { "readOnly": true, "executesSwaps": false, "custodiesAssets": false, "usesWallets": false, "financialAdvice": false },
+  "license": "Apache-2.0"
+}

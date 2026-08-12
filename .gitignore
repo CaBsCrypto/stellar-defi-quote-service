@@ -1,0 +1,26 @@
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Logs and runtime artifacts
+*.log
+logs/
+coverage/
+.nyc_output/
+dist/
+build/
+.cache/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

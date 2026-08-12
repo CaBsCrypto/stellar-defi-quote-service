@@ -1,0 +1,14 @@
+{
+  "name": "stellar-defi-quote-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Servicio local determinista de cotización y riesgo DeFi para Stellar.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22.6.0" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "check": "node --check src/server.ts && node --check src/quote.ts"
+  }
+}
